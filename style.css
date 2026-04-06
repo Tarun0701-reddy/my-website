@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.container {
+  width: 360px;
+}
+
+.form-box {
+  background: rgba(255,255,255,0.1);
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+  color: white;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.tab {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  background: transparent;
+  color: #ccc;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.tab.active {
+  color: #00e6e6;
+  border-bottom: 2px solid #00e6e6;
+}
+
+/* Forms */
+.form {
+  display: none;
+}
+
+.form.active {
+  display: block;
+}
+
+.form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.form-control {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+.form-control input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-bottom: 2px solid #ccc;
+  background: transparent;
+  color: white;
+  outline: none;
+}
+
+.form-control label {
+  position: absolute;
+  top: 10px;
+  left: 0;
+  color: #ccc;
+  transition: 0.3s;
+}
+
+.form-control input:focus + label,
+.form-control input:valid + label {
+  top: -10px;
+  font-size: 12px;
+  color: #00e6e6;
+}
+
+/* Validation */
+.form-control.error input {
+  border-bottom: 2px solid #ff4d4d;
+}
+
+.form-control.success input {
+  border-bottom: 2px solid #00ff88;
+}
+
+.form-control small {
+  color: #ff4d4d;
+  position: absolute;
+  bottom: -18px;
+  visibility: hidden;
+  font-size: 12px;
+}
+
+.form-control.error small {
+  visibility: visible;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #00e6e6, #0072ff);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
